@@ -1427,7 +1427,7 @@ p {
 .floating-whatsapp {
   position: fixed;
   z-index: 10;
-  right: 23px;
+  left: 23px;
   bottom: 20px;
   display: flex;
   min-height: 48px;
@@ -1907,7 +1907,7 @@ p {
   }
 
   .floating-whatsapp {
-    right: 12px;
+    left: 12px;
     bottom: 12px;
     min-height: 43px;
     gap: 7px;
